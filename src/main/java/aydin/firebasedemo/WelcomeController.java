@@ -13,6 +13,6 @@ public class WelcomeController {
 
     @FXML
     private void goToSignIn() throws IOException {
-        DemoApp.setRoot("signin");
+        DemoApp.setRoot("primary");
     }
 }

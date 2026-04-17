@@ -7,15 +7,13 @@
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.VBox?>
 
-<VBox alignment="CENTER" spacing="20.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="aydin.firebasedemo.SignInController">
+<VBox alignment="CENTER" spacing="20.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="aydin.firebasedemo.WelcomeController">
+
+    <stylesheets>
+        <URL value="@style.css" />
+    </stylesheets>
+
     <children>
-        <Label text="Sign In" />
-        <TextField fx:id="emailField" promptText="Email" />
-        <PasswordField fx:id="passwordField" promptText="Password" />
-        <Button text="Sign In" onAction="#signIn" />
-        <Button text="Back" onAction="#goBack" />
-        <Label fx:id="messageLabel" />
-    <padding>
-        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
-    </padding>
+        <Label text="Sign In Screen" />
+    </children>
 </VBox>
