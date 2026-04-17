@@ -1,0 +1,25 @@
+.root {
+    -fx-background-color: #f8f1f1;
+    -fx-font-family: "Segoe UI", Arial;
+}
+
+.button {
+    -fx-background-color: #c62828;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #8e0000;
+}
+
+.text-field {
+    -fx-border-color: #ced4da;
+    -fx-border-radius: 4;
+}
+
+
+.text-area {
+    -fx-border-color: #c62828;
+    -fx-border-radius: 4;
+}
